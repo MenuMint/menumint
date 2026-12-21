@@ -270,7 +270,7 @@ footer{border-top:1px solid var(--line);padding-block:32px}
         <ol class="steps">
           <li><b>1.</b><span>Add your services.</span></li>
           <li><b>2.</b><span>Fill in your details below.</span></li>
-          <li><b>3.</b><span>Copy the message and send it to @menumint.design in an Instagram DM.</span></li>
+          <li><b>3.</b><span>Open the Instagram DM, paste your copied order, and tap Send.</span></li>
         </ol>
         <div class="field">
           <label for="f-name">Your name</label>
@@ -287,11 +287,11 @@ footer{border-top:1px solid var(--line);padding-block:32px}
         <div class="field">
           <label for="msg">Your order message</label>
           <textarea id="msg" rows="9" readonly placeholder="Add a service to build your order message."></textarea>
-          <p class="hint">Copy this and paste it into an Instagram DM to @menumint.design.</p>
+          <p class="hint">The Instagram button copies your order. Paste it into the DM and tap Send.</p>
         </div>
         <div class="actions">
           <button type="button" class="btn btn-mint" id="copy" data-act="copy">Copy order message</button>
-          <a class="btn btn-purple" id="dm" href="https://ig.me/m/menumint.design" target="_blank" rel="noopener">Open Instagram DM</a>
+          <a class="btn btn-purple" id="dm" href="https://ig.me/m/menumint.design" target="_blank" rel="noopener">Copy order &amp; open Instagram DM</a>
           <button type="button" class="linkbtn" id="clear" data-act="clear">Clear order</button>
         </div>
         <p id="status" role="status"></p>
@@ -437,12 +437,12 @@ footer{border-top:1px solid var(--line);padding-block:32px}
   }
   function setStatus(t) { byId('status').textContent = t; }
 
-  function copyMessage() {
+  function copyMessage(doneMessage) {
     var el = byId('msg');
     var text = el.value;
     if (!text) return;
     var done = function () {
-      setStatus('Copied. Now open the Instagram DM and paste it in.');
+      setStatus(doneMessage || 'Copied. Now open the Instagram DM and paste it in.');
     };
     var fallback = function () {
       var ok = false;
@@ -461,6 +461,14 @@ footer{border-top:1px solid var(--line);padding-block:32px}
       fallback();
     }
   }
+
+  byId('dm').addEventListener('click', function () {
+    if (count()) {
+      copyMessage('Order copied. Paste it into the Instagram DM and tap Send.');
+    } else {
+      setStatus('Add a service first to copy your order message.');
+    }
+  });
 
   document.addEventListener('click', function (e) {
     var b = e.target.closest('[data-act]');
