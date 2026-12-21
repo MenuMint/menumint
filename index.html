@@ -4,6 +4,17 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>MenuMint</title>
+<meta name="description" content="Digital menus, price lists, catalogs, flyers and social graphics from MenuMint.">
+<link rel="icon" type="image/png" href="./assets/Menu.png">
+<link rel="apple-touch-icon" href="./assets/Menu.png">
+<meta property="og:type" content="website">
+<meta property="og:title" content="MenuMint">
+<meta property="og:description" content="Make your business look its best.">
+<meta property="og:image" content="https://menumint.github.io/menumint/assets/Menu.png">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="MenuMint">
+<meta name="twitter:description" content="Make your business look its best.">
+<meta name="twitter:image" content="https://menumint.github.io/menumint/assets/Menu.png">
 <meta name="claude:search" content="MenuMint is a small design studio storefront for menus, price lists, product catalogs, flyers and social media graphics. Visitors browse six services with prices, add them to an order, fill in their details and copy a ready-made order message to send in a direct message. Dark page with purple and mint green accents and italic serif headings. Similar to a freelance designer's price menu or service shop.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -47,7 +58,8 @@ a:focus-visible,button:focus-visible,input:focus-visible,textarea:focus-visible{
 /* Header + hero */
 .top{background:radial-gradient(800px 460px at 88% -10%,rgba(169,31,217,.32),transparent 65%),radial-gradient(600px 400px at 0% 100%,rgba(95,233,183,.12),transparent 70%),var(--ink)}
 nav{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:8px 24px;padding-block:16px;border-bottom:1px solid var(--line)}
-.logo{font-family:var(--display);font-style:italic;font-weight:700;font-size:30px;text-decoration:none;line-height:1}
+.logo{display:inline-flex;align-items:center;gap:8px;font-family:var(--display);font-style:italic;font-weight:700;font-size:30px;text-decoration:none;line-height:1}
+.logo img{width:44px;height:44px;border-radius:8px;object-fit:cover}
 .logo .m1{color:var(--lav)}
 .logo .m2{color:var(--mint)}
 .navlinks{display:flex;flex-wrap:wrap;align-items:center;gap:4px 8px}
@@ -139,7 +151,7 @@ footer{border-top:1px solid var(--line);padding-block:32px}
 <header class="top">
   <div class="wrap">
     <nav aria-label="Main">
-      <a class="logo" href="#top" aria-label="MenuMint, back to top"><span class="m1">Menu</span><span class="m2">Mint</span></a>
+      <a class="logo" href="#top" aria-label="MenuMint, back to top"><img src="./assets/Menu.png" alt="" width="44" height="44"><span class="m1">Menu</span><span class="m2">Mint</span></a>
       <div class="navlinks">
         <a href="#services">Services</a>
         <a href="#why">Why MenuMint</a>
