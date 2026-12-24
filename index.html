@@ -10,7 +10,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>MenuMint</title>
-<meta name="description" content="Digital menus, price lists, catalogs, flyers and social graphics from MenuMint.">
+<meta name="description" content="Digital menus, price lists, catalogs, flyers, social graphics and affordable website design from MenuMint.">
 <link rel="icon" type="image/png" href="./assets/Menu.png?v=99fa2da">
 <link rel="apple-touch-icon" href="./assets/Menu.png?v=99fa2da">
 <meta property="og:type" content="website">
@@ -24,7 +24,7 @@
 <meta name="twitter:title" content="MenuMint">
 <meta name="twitter:description" content="Make your business look its best.">
 <meta name="twitter:image" content="https://menumint.github.io/menumint/assets/menu-preview.png">
-<meta name="claude:search" content="MenuMint is a small design studio storefront for menus, price lists, product catalogs, flyers and social media graphics. Visitors browse six services with prices, add them to an order, fill in their details and copy a ready-made order message to send in a direct message. Dark page with purple and mint green accents and italic serif headings. Similar to a freelance designer's price menu or service shop.">
+<meta name="claude:search" content="MenuMint is a small design studio storefront for menus, price lists, product catalogs, flyers, social media graphics and affordable custom website design. Visitors browse design services and website packages, then contact MenuMint to order. Dark page with purple and mint green accents and italic serif headings.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:ital,wght@1,500;1,700&family=DM+Sans:wght@400;500;700&display=swap" rel="stylesheet">
@@ -100,6 +100,9 @@ nav{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between
 .band.alt .card{background:var(--ink)}
 .card h3{font-size:21px;line-height:1.25;font-weight:700}
 .card p{color:var(--muted);margin-top:8px}
+.website-card ul{display:flex;flex-direction:column;gap:6px;margin:16px 0 0;padding-left:20px;color:var(--muted)}
+.website-card li::marker{color:var(--mint)}
+.website-note{margin-top:24px;color:var(--muted);font-size:14px}
 .card-foot{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:12px 16px}
 .price{font-family:var(--display);font-style:italic;font-weight:500;font-size:48px;line-height:1;color:var(--mint);font-variant-numeric:tabular-nums}
 .price.sm{font-size:36px}
@@ -163,6 +166,7 @@ footer{border-top:1px solid var(--line);padding-block:32px}
       <a class="logo" href="#top" aria-label="MenuMint, back to top"><img src="./assets/Menu.png?v=99fa2da" alt="" width="44" height="44"><span class="m1">Menu</span><span class="m2">Mint</span></a>
       <div class="navlinks">
         <a href="#services">Services</a>
+        <a href="#websites">Website design</a>
         <a href="#why">Why MenuMint</a>
         <a href="https://instagram.com/menumint.design" target="_blank" rel="noopener">Instagram</a>
         <a class="btn btn-mint" href="#order">Your order <span class="badge" id="count" hidden>0</span></a>
@@ -227,6 +231,88 @@ footer{border-top:1px solid var(--line);padding-block:32px}
       <p>Pick what you need and add it to your order. You can change quantities any time.</p>
     </div>
     <div class="cards" id="grid"></div>
+  </div>
+</section>
+
+<section id="websites" class="band alt">
+  <div class="wrap">
+    <div class="sec-head">
+      <h2 class="disp">Website design</h2>
+      <p>Affordable, modern websites built to help your business grow.</p>
+      <p>MenuMint — Your business, your online presence.</p>
+    </div>
+    <div class="cards">
+      <article class="card website-card">
+        <div>
+          <h3>Basic Website</h3>
+          <p>A polished one-page home for your business.</p>
+          <ul>
+            <li>1-page professional website</li>
+            <li>Mobile-friendly design</li>
+            <li>Business information and contact details</li>
+            <li>Social media links</li>
+          </ul>
+        </div>
+        <div class="card-foot"><span class="price">$75</span><a class="btn btn-mint" href="https://ig.me/m/menumint.design" target="_blank" rel="noopener">Ask about this</a></div>
+      </article>
+      <article class="card website-card">
+        <div>
+          <h3>Standard Website</h3>
+          <p>A multi-page site with the essentials to connect with customers.</p>
+          <ul>
+            <li>3–5 custom pages</li>
+            <li>Modern professional design</li>
+            <li>Mobile-friendly layout</li>
+            <li>Contact form</li>
+            <li>Social media integration</li>
+          </ul>
+        </div>
+        <div class="card-foot"><span class="price">$150</span><a class="btn btn-mint" href="https://ig.me/m/menumint.design" target="_blank" rel="noopener">Ask about this</a></div>
+      </article>
+      <article class="card website-card">
+        <div>
+          <h3>Professional Website</h3>
+          <p>A custom-branded site to showcase your products or services.</p>
+          <ul>
+            <li>5–8 custom pages</li>
+            <li>Custom branding and design</li>
+            <li>Mobile-friendly layout</li>
+            <li>Contact forms</li>
+            <li>Product or service showcases</li>
+            <li>Basic SEO setup</li>
+          </ul>
+        </div>
+        <div class="card-foot"><span class="price">$250</span><a class="btn btn-mint" href="https://ig.me/m/menumint.design" target="_blank" rel="noopener">Ask about this</a></div>
+      </article>
+      <article class="card website-card">
+        <div>
+          <h3>Advanced Website</h3>
+          <p>Flexible custom design and functionality tailored to your needs.</p>
+          <ul>
+            <li>Custom website design</li>
+            <li>Booking or appointment features</li>
+            <li>Advanced functionality</li>
+            <li>Product catalogs</li>
+            <li>Additional custom features</li>
+          </ul>
+        </div>
+        <div class="card-foot"><span class="price sm">Starting at $350</span><a class="btn btn-mint" href="https://ig.me/m/menumint.design" target="_blank" rel="noopener">Ask about this</a></div>
+      </article>
+      <article class="card website-card">
+        <div>
+          <h3>Website Maintenance</h3>
+          <p>Ongoing help to keep your site current and in good shape.</p>
+          <ul>
+            <li>Website updates</li>
+            <li>Text and image changes</li>
+            <li>General maintenance</li>
+            <li>Content updates</li>
+          </ul>
+        </div>
+        <div class="card-foot"><span class="price sm">$25–$50/month</span><a class="btn btn-mint" href="https://ig.me/m/menumint.design" target="_blank" rel="noopener">Ask about this</a></div>
+      </article>
+    </div>
+    <p class="website-note">Domain names, hosting, premium integrations, and third-party fees may cost extra.</p>
   </div>
 </section>
 
