@@ -1,0 +1,102 @@
+<!doctype html>
+<html lang="en">
+<head>
+<script async src="https://www.googletagmanager.com/gtm.js?id=GTM-K2WTMRDZ"></script>
+<script>window.dataLayer = window.dataLayer || []; function gtag(){dataLayer.push(arguments);} gtag('js', new Date());</script>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>MenuMint | Contact</title>
+<meta name="description" content="Contact MenuMint about digital design services or website design packages.">
+<link rel="icon" type="image/png" href="./assets/Menu.png?v=99fa2da">
+<link rel="apple-touch-icon" href="./assets/Menu.png?v=99fa2da">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:ital,wght@1,500;1,700&family=DM+Sans:wght@400;500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="./styles.css">
+</head>
+<body>
+<div id="top">
+  <header class="top">
+    <div class="wrap">
+      <nav aria-label="Main">
+        <a class="logo" href="index.html#top" aria-label="MenuMint, home"><img src="./assets/Menu.png?v=99fa2da" alt="" width="44" height="44"><span class="m1">Menu</span><span class="m2">Mint</span></a>
+        <div class="navlinks">
+          <a href="website-design.html">Website design</a>
+          <a href="index.html">Digital services</a>
+          <a class="btn btn-mint" href="contact.html" aria-current="page">Contact <span class="badge" id="count" hidden>0</span></a>
+        </div>
+      </nav>
+      <div class="hero">
+        <div class="hero-copy">
+          <p class="eyebrow">Get in touch</p>
+          <h1 class="disp">Let's grow your <span class="hl">business.</span></h1>
+          <p class="lead">Tell us what you need, then send your request to MenuMint in an Instagram message.</p>
+          <div class="cta-row">
+            <a class="btn btn-mint" href="https://instagram.com/menumint.design" target="_blank" rel="noopener">Visit Instagram</a>
+            <a class="btn btn-ghost" href="website-design.html">View website packages</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <section class="band">
+      <div class="wrap">
+        <div class="sec-head">
+          <h2 class="disp">Contact &amp; order</h2>
+          <p>Your digital-service order is saved in this browser. Add services from the Digital Services page, then review your request here.</p>
+        </div>
+        <div class="order">
+          <section aria-labelledby="cart-h">
+            <h3 id="cart-h">Order summary</h3>
+            <div id="lines"></div>
+          </section>
+          <section aria-labelledby="send-h">
+            <h3 id="send-h">Send us a message</h3>
+            <ol class="steps">
+              <li><b>1.</b><span>Add digital services or choose a website package.</span></li>
+              <li><b>2.</b><span>Fill in your details and any project notes.</span></li>
+              <li><b>3.</b><span>Copy your message, open Instagram, paste it, and tap Send.</span></li>
+            </ol>
+            <div class="field">
+              <label for="f-name">Your name</label>
+              <input id="f-name" type="text" autocomplete="name" maxlength="80">
+            </div>
+            <div class="field">
+              <label for="f-biz">Business name</label>
+              <input id="f-biz" type="text" autocomplete="organization" maxlength="80">
+            </div>
+            <div class="field">
+              <label for="f-notes">Notes (service, colors, style, deadline)</label>
+              <textarea id="f-notes" rows="3" maxlength="500"></textarea>
+              <p class="hint">For website design or maintenance, note the package you are interested in here.</p>
+            </div>
+            <div class="field">
+              <label for="msg">Your message</label>
+              <textarea id="msg" rows="9" readonly placeholder="Add a digital service to build your order message."></textarea>
+              <p class="hint">The Instagram button copies your message. Paste it into the DM and tap Send.</p>
+            </div>
+            <div class="actions">
+              <button type="button" class="btn btn-mint" id="copy" data-act="copy">Copy message</button>
+              <a class="btn btn-purple" id="dm" href="https://ig.me/m/menumint.design" target="_blank" rel="noopener">Copy &amp; open Instagram DM</a>
+              <button type="button" class="linkbtn" id="clear" data-act="clear">Clear order</button>
+            </div>
+            <p id="status" role="status"></p>
+          </section>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="wrap foot">
+      <a class="logo" href="index.html#top" aria-label="MenuMint, home"><img src="./assets/Menu.png?v=99fa2da" alt="" width="44" height="44"><span class="m1">Menu</span><span class="m2">Mint</span></a>
+      <a href="https://instagram.com/menumint.design" target="_blank" rel="noopener" style="display:inline-flex;align-items:center;min-height:44px">@menumint.design on Instagram</a>
+      <span>&copy; 2026 MenuMint</span>
+    </div>
+  </footer>
+</div>
+<script src="./app.js" defer></script>
+</body>
+</html>
