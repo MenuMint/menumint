@@ -662,3 +662,105 @@ footer { border-top:1px solid var(--line); padding-block:30px; background:var(--
   .btn, .card { transition:none; }
   .btn:hover, .card:hover { transform:none; }
 }
+
+
+/* MenuMint — cinematic emerald crystal atmosphere */
+.top {
+  position: relative;
+  isolation: isolate;
+  overflow: hidden;
+  color: #eef4ef;
+  background:
+    radial-gradient(ellipse at 68% 42%, rgba(12, 118, 105, .30), transparent 34rem),
+    radial-gradient(ellipse at 18% 82%, rgba(26, 83, 73, .36), transparent 32rem),
+    linear-gradient(118deg, #061714 0%, #0a2420 48%, #071512 100%);
+  border-bottom-color: rgba(194, 157, 91, .26);
+}
+.top::before {
+  content: "";
+  position: absolute;
+  z-index: 0;
+  inset: -18%;
+  pointer-events: none;
+  opacity: .8;
+  background:
+    radial-gradient(circle at 18% 22%, rgba(210, 235, 220, .2) 0 1px, transparent 2px),
+    radial-gradient(circle at 74% 17%, rgba(224, 179, 105, .78) 0 1px, transparent 2px),
+    radial-gradient(circle at 88% 64%, rgba(91, 221, 197, .62) 0 1.5px, transparent 2.5px),
+    radial-gradient(circle at 46% 78%, rgba(229, 194, 139, .62) 0 1px, transparent 2px),
+    radial-gradient(ellipse at 50% 50%, transparent 20%, rgba(0, 0, 0, .3) 100%);
+  background-size: 190px 170px, 260px 230px, 310px 280px, 220px 200px, auto;
+  animation: mint-particles 26s linear infinite;
+}
+.top nav, .top .hero { position: relative; z-index: 2; }
+.top .logo .m1 { color: #f0f4ee; }
+.top .logo .m2 { color: #82c5ae; }
+.top .navlinks > a:not(.btn) { color: #c0d0c8; }
+.top .navlinks > a:not(.btn):hover,
+.top .navlinks > a[aria-current="page"]:not(.btn) { color: #f0c98c; }
+.top .hero .eyebrow { color: #d8b274; }
+.top .hero h1 { color: #f0f4ee; }
+.top .hero h1 .hl, .top .hero h1 .pp { color: #73c6ae; }
+.top .hero p.lead { color: #bdcec5; }
+.top .hero-art {
+  position: relative;
+  border-color: rgba(209, 179, 125, .32);
+  background: rgba(11, 34, 30, .68);
+  box-shadow: 0 24px 80px rgba(0, 0, 0, .34), 0 0 50px rgba(27, 180, 151, .16);
+  backdrop-filter: blur(8px);
+}
+.top .hero-art svg { filter: drop-shadow(0 14px 28px rgba(0,0,0,.24)); }
+
+.hero-home { position: relative; isolation: isolate; }
+.hero-home::before {
+  content: "";
+  position: absolute;
+  z-index: -1;
+  width: clamp(250px, 35vw, 480px);
+  aspect-ratio: 1;
+  right: 23%;
+  top: 4%;
+  border: 1px solid rgba(218, 173, 103, .58);
+  border-radius: 50%;
+  box-shadow: 0 0 0 18px rgba(218, 173, 103, .045), 0 0 55px rgba(38, 199, 171, .18), inset 0 0 50px rgba(31, 180, 157, .1);
+  transform: rotateX(68deg) rotateZ(-24deg);
+  animation: mint-orbit 24s linear infinite;
+  pointer-events: none;
+}
+.hero-home::after {
+  content: "";
+  position: absolute;
+  z-index: -1;
+  width: clamp(115px, 17vw, 220px);
+  aspect-ratio: .78;
+  right: 38%;
+  top: 17%;
+  clip-path: polygon(50% 0, 100% 34%, 75% 100%, 22% 78%, 0 28%);
+  background:
+    linear-gradient(138deg, rgba(197, 255, 237, .9), rgba(15, 151, 137, .24) 28%, transparent 48%),
+    linear-gradient(35deg, transparent 38%, rgba(205, 157, 91, .75) 39%, rgba(205, 157, 91, .08) 41%, transparent 44%),
+    linear-gradient(160deg, #174f49, #0b2724 55%, #1b8275);
+  opacity: .62;
+  filter: drop-shadow(0 0 24px rgba(33, 212, 184, .28));
+  animation: mint-crystal-drift 13s ease-in-out infinite;
+  pointer-events: none;
+}
+@keyframes mint-particles {
+  from { transform: translate3d(0, 0, 0); }
+  to { transform: translate3d(-65px, 42px, 0); }
+}
+@keyframes mint-orbit {
+  from { transform: rotateX(68deg) rotateZ(-24deg); }
+  to { transform: rotateX(68deg) rotateZ(336deg); }
+}
+@keyframes mint-crystal-drift {
+  0%, 100% { transform: translate3d(0, 0, 0) rotate(0deg); }
+  50% { transform: translate3d(16px, -20px, 0) rotate(9deg); }
+}
+@media (max-width: 760px) {
+  .hero-home::before { right: -12%; top: 36%; width: 300px; }
+  .hero-home::after { right: 6%; top: 43%; width: 135px; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .top::before, .hero-home::before, .hero-home::after { animation: none; }
+}
