@@ -36,10 +36,10 @@ a:focus-visible,button:focus-visible,input:focus-visible,textarea:focus-visible{
 /* Header + hero */
 .top{background:radial-gradient(800px 460px at 88% -10%,rgba(169,31,217,.32),transparent 65%),radial-gradient(600px 400px at 0% 100%,rgba(95,233,183,.12),transparent 70%),var(--ink)}
 nav{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:8px 24px;padding-block:16px;border-bottom:1px solid var(--line)}
-.logo{display:inline-flex;align-items:center;gap:8px;font-family:var(--display);font-style:italic;font-weight:700;font-size:30px;text-decoration:none;line-height:1}
-.logo img{width:44px;height:44px;border-radius:8px;object-fit:cover}
-.logo .m1{color:var(--lav)}
-.logo .m2{color:var(--mint)}
+.logo{display:inline-flex;align-items:center;gap:10px;font-family:var(--body);font-style:normal;font-weight:700;font-size:22px;letter-spacing:-.06em;text-decoration:none;line-height:1}
+.logo img{width:42px;height:42px;border-radius:10px;object-fit:cover}
+.logo .m1{color:var(--text)}
+.logo .m2{color:#DDAA62}
 .navlinks{display:flex;flex-wrap:wrap;align-items:center;gap:4px 8px}
 .navlinks a{display:inline-flex;align-items:center;min-height:44px;padding:0 12px;font-weight:500;text-decoration:none}
 .navlinks a:hover{color:var(--mint)}
@@ -142,6 +142,16 @@ nav{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between
 .site-page{min-height:235px;padding:12px 13px 10px}
 .site-nav{display:flex;align-items:center;justify-content:space-between;gap:8px;font-size:7px;letter-spacing:.08em}
 .site-nav span{font-size:6px;letter-spacing:.06em}
+.site-nav .site-brand{display:inline-flex;align-items:center;gap:4px;font-size:inherit;letter-spacing:normal;line-height:1}
+.site-brand svg{width:17px;height:17px;flex:none}
+.site-brand-olive{color:#53634B}
+.site-brand-olive span{font:500 8px var(--display);letter-spacing:.02em}
+.site-brand-fieldwork{color:#526954}
+.site-brand-fieldwork>span{display:flex;flex-direction:column;gap:2px}
+.site-brand-fieldwork strong{font:italic 12px/1 var(--display);letter-spacing:-.04em}
+.site-brand-fieldwork em{font:500 5px/1 var(--body);font-style:normal;letter-spacing:.11em}
+.site-brand-forma{color:#252525}
+.site-brand-forma>span{font:700 7px/1.05 var(--body);letter-spacing:.1em}
 .site-olive-hero{position:relative;display:flex;align-items:center;min-height:170px;margin-top:10px;padding:18px;background:#E8E1D3;overflow:hidden}
 .site-overline{font-size:7px;letter-spacing:.13em;text-transform:uppercase}
 .site-headline{margin-top:8px;font:italic 27px/1 var(--display);letter-spacing:-.04em}
