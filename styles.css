@@ -229,6 +229,45 @@ nav {
 }
 
 /* Sections */
+.booking {
+  border-bottom: 1px solid #bdcbbd;
+  background: var(--mint-pale);
+}
+
+.booking-inner {
+  display: grid;
+  grid-template-columns: minmax(0, 1.1fr) minmax(280px, .9fr);
+  align-items: center;
+  gap: 48px;
+  min-height: 220px;
+  padding-block: 38px;
+}
+
+.booking-copy {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.booking h2 {
+  max-width: 720px;
+  font-size: clamp(38px, 5vw, 58px);
+  line-height: 1.05;
+}
+
+.booking-action {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 18px;
+}
+
+.booking-action p {
+  max-width: 440px;
+  color: var(--muted);
+  font-size: 17px;
+}
+
 .band { padding-block: 88px; }
 .band.alt { background: var(--surface-soft); }
 
@@ -627,6 +666,8 @@ footer { border-top:1px solid var(--line); padding-block:30px; background:var(--
   .hero-home { grid-template-columns:1fr; }
   .hero-art { width:100%; max-width:560px; }
   .hero h1 { font-size:clamp(46px,13vw,70px); }
+  .booking-inner { grid-template-columns:1fr; gap:20px; min-height:0; }
+  .booking-action { gap:14px; }
   .band { padding-block:64px; }
   .cards { grid-template-columns:1fr; }
   .feature { grid-column:auto; }
