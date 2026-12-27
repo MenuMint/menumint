@@ -74,8 +74,12 @@
   }
   function lines() {
     if (!count()) {
-      return '<div class="empty"><p class="muted">Your order is empty. Add a service to get started.</p>' +
-        '<a class="btn btn-mint" href="index.html#services">Browse services</a></div>';
+      var emptyCopy = selectedPackage
+        ? 'You selected ' + selectedPackage + '. Your website inquiry is ready below — no digital services need to be added.'
+        : 'Your order is empty. Add a digital service to get started, or ask about a website package.';
+      return '<div class="empty"><p class="muted">' + emptyCopy + '</p>' +
+        '<a class="btn btn-mint" href="' + (selectedPackage ? 'website-design.html' : 'index.html#services') + '">' +
+        (selectedPackage ? 'View website packages' : 'Browse services') + '</a></div>';
     }
     var html = SERVICES.filter(function (s) { return cart[s.id]; }).map(function (s) {
       return '<div class="line"><div class="ln"><strong>' + s.name + '</strong><span class="muted">' + money(s.price) + ' each</span></div>' +
