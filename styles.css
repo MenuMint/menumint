@@ -659,7 +659,7 @@ footer { border-top:1px solid var(--line); padding-block:30px; background:var(--
 @media (max-width: 760px) {
   .wrap { width: min(100% - 40px, 1240px); }
   nav { flex-wrap:wrap; gap:8px 16px; padding-block:14px; }
-  .navlinks { width:100%; order:2; justify-content:space-between; overflow-x:auto; }
+  .navlinks { width:100%; order:2; justify-content:flex-start; flex-wrap:wrap; gap:4px 8px; overflow:visible; }
   .navlinks > a:not(.btn) { padding-inline:8px; }
   .navlinks .btn { margin-left:0; padding-inline:12px; }
   .hero { min-height:0; padding-block:54px 64px; }
