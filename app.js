@@ -1,11 +1,11 @@
 (function () {
   var SERVICES = [
-    { id: 'digital-menu', name: 'Digital Menu', desc: 'A clean menu your customers can open on any phone.', price: 35 },
-    { id: 'price-list', name: 'Business Price List', desc: 'Your services and prices on one tidy page.', price: 35 },
-    { id: 'catalog', name: 'Product Catalog (3 pages)', desc: 'Three pages that show off what you sell.', price: 65 },
-    { id: 'flyer', name: 'Promotional Flyer', desc: 'One eye-catching flyer for a sale or launch.', price: 20 },
-    { id: 'social', name: '3 Social Media Graphics', desc: 'Three matching posts for your feed.', price: 25 },
-    { id: 'bundle', name: 'Premium Design Bundle', desc: 'A full set of designs made to match your brand.', price: 110, featured: true }
+    { id: 'digital-menu', name: 'Digital Menu', desc: 'A clean menu your customers can open on any phone.', price: 35, includes: 'One custom digital menu, your items and prices, brand-matched styling.', delivery: 'Timing confirmed with your quote.', revisions: 'Revision plan agreed before design begins.' },
+    { id: 'price-list', name: 'Business Price List', desc: 'Your services and prices on one tidy page.', price: 35, includes: 'One custom price list, organized services and prices, brand-matched styling.', delivery: 'Timing confirmed with your quote.', revisions: 'Revision plan agreed before design begins.' },
+    { id: 'catalog', name: 'Product Catalog (3 pages)', desc: 'Three pages that show off what you sell.', price: 65, includes: 'Three designed pages, product names and details, coordinated layout.', delivery: 'Timing confirmed with your quote.', revisions: 'Revision plan agreed before design begins.' },
+    { id: 'flyer', name: 'Promotional Flyer', desc: 'One eye-catching flyer for a sale or launch.', price: 20, includes: 'One custom promotional flyer with your offer and business details.', delivery: 'Timing confirmed with your quote.', revisions: 'Revision plan agreed before design begins.' },
+    { id: 'social', name: '3 Social Media Graphics', desc: 'Three matching posts for your feed.', price: 25, includes: 'Three matching graphics sized for social media, using your brand style.', delivery: 'Timing confirmed with your quote.', revisions: 'Revision plan agreed before design begins.' },
+    { id: 'bundle', name: 'Premium Design Bundle', desc: 'A full set of designs made to match your brand.', price: 110, includes: 'A coordinated mix of custom business designs, planned around your needs.', delivery: 'Timing confirmed with your quote.', revisions: 'Revision plan agreed before design begins.', featured: true }
   ];
   var MAX_QTY = 9;
   var cart = {};
@@ -54,8 +54,13 @@
   function card(s) {
     return '<article class="card' + (s.featured ? ' feature' : '') + '">' +
       '<div class="card-main">' + (s.featured ? '<span class="tag">Bundle</span>' : '') +
-      '<h3>' + s.name + '</h3><p>' + s.desc + '</p></div>' +
-      '<div class="card-foot"><span class="price">' + money(s.price) + '</span>' + control(s) + '</div></article>';
+      '<h3>' + s.name + '</h3><p>' + s.desc + '</p>' +
+      '<ul class="service-details">' +
+      '<li><strong>Includes</strong><span>' + s.includes + '</span></li>' +
+      '<li><strong>Delivery</strong><span>' + s.delivery + '</span></li>' +
+      '<li><strong>Revisions</strong><span>' + s.revisions + '</span></li>' +
+      '</ul></div>' +
+      '<div class="card-foot"><div class="service-price"><small>Starting at</small><span class="price">' + money(s.price) + '</span></div>' + control(s) + '</div></article>';
   }
   function lines() {
     if (!count()) {
