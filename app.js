@@ -86,11 +86,14 @@
     return html + '<div class="totalrow"><span>Total</span><span class="price sm">' + money(total()) + '</span></div>';
   }
   function message() {
-    if (!count()) return '';
+    var hasOrder = count() > 0;
+    if (!hasOrder && !form.name.trim() && !form.biz.trim() && !form.notes.trim()) return '';
     var rows = SERVICES.filter(function (s) { return cart[s.id]; }).map(function (s) {
       return '- ' + s.name + ' x' + cart[s.id] + ' (' + money(s.price * cart[s.id]) + ')';
     });
-    var t = 'Hi MenuMint! I would like to order:\n' + rows.join('\n') + '\nTotal: ' + money(total());
+    var t = hasOrder
+      ? 'Hi MenuMint! I would like to order:\n' + rows.join('\n') + '\nTotal: ' + money(total())
+      : 'Hi MenuMint! I would like to ask about your services.';
     if (form.name.trim()) t += '\nName: ' + form.name.trim();
     if (form.biz.trim()) t += '\nBusiness: ' + form.biz.trim();
     if (form.notes.trim()) t += '\nNotes: ' + form.notes.trim();
@@ -100,11 +103,11 @@
     var msg = byId('msg');
     if (!msg) return;
     msg.value = message();
-    var empty = !count();
+    var empty = !msg.value;
     var copy = byId('copy');
     var clear = byId('clear');
     if (copy) copy.disabled = empty;
-    if (clear) clear.hidden = empty;
+    if (clear) clear.hidden = count() === 0;
   }
   function render() {
     var a = document.activeElement;
@@ -169,8 +172,8 @@
   var dm = byId('dm');
   if (dm) {
     dm.addEventListener('click', function () {
-      if (count()) copyMessage('Order copied. Paste it into the Instagram DM and tap Send.');
-      else setStatus('Add a service first to copy your order message.');
+      if (message()) copyMessage('Message copied. Paste it into the Instagram DM and tap Send.');
+      else setStatus('Add your project details first so we can prepare your message.');
     });
   }
 
