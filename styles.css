@@ -935,3 +935,15 @@ footer { border-top:1px solid var(--line); padding-block:30px; background:var(--
 #services .service-price small { color:var(--muted); font-size:11px; font-weight:700; letter-spacing:.08em; text-transform:uppercase; }
 #services .service-price .price { line-height:1.15; }
 @media (max-width:480px) { #services .card-foot { align-items:center; } }
+
+
+/* Website package FAQs */
+.website-faq .faq-list { max-width:860px; margin:0 auto; border-top:1px solid var(--line); }
+.website-faq .faq-item { border-bottom:1px solid var(--line); padding:0; }
+.website-faq .faq-item summary { position:relative; cursor:pointer; padding:21px 42px 21px 2px; color:var(--ink); font-weight:700; list-style:none; }
+.website-faq .faq-item summary::-webkit-details-marker { display:none; }
+.website-faq .faq-item summary::after { content:"+"; position:absolute; right:5px; top:50%; transform:translateY(-50%); color:var(--mint-dark); font-size:24px; font-weight:400; }
+.website-faq .faq-item[open] summary::after { content:"−"; }
+.website-faq .faq-item p { max-width:720px; margin:0; padding:0 34px 21px 2px; color:var(--muted); line-height:1.7; }
+.website-faq .faq-cta { display:flex; align-items:center; justify-content:center; flex-wrap:wrap; gap:18px; margin-top:32px; text-align:center; }
+.website-faq .faq-cta p { margin:0; color:var(--muted); }
