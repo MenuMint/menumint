@@ -25,6 +25,16 @@
     });
   } catch (e) {}
 
+  // Carry the selected website package into the contact request.
+  var selectedPackage = new URLSearchParams(window.location.search).get('package');
+  var allowedPackages = ['Basic Website','Standard Website','Professional Website','Advanced Website','Website Maintenance'];
+  if (selectedPackage && allowedPackages.indexOf(selectedPackage) !== -1) {
+    var packageNote = 'Interested in: ' + selectedPackage;
+    if (form.notes.indexOf(packageNote) === -1) {
+      form.notes = form.notes.trim() ? packageNote + '\n' + form.notes : packageNote;
+    }
+  }
+
   function save() {
     try {
       localStorage.setItem('mm-cart', JSON.stringify(cart));
